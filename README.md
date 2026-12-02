@@ -10,7 +10,7 @@ This is the web-based client for the **HairSync** ecosystem. It provides a moder
 - **Responsive Design:** Optimized for desktop and mobile devices to allow on-the-go management.
 
 ## 🛠️ Tech Stack
-- **Library:** React (TypeScript)
+- **Library:** React (JavaScript)
 - **State Management:** Context API / Hooks
 - **HTTP Client:** Axios (Interceptors for JWT injection)
 - **Routing:** React Router v6
